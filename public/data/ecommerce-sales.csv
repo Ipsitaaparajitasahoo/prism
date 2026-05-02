@@ -1,0 +1,61 @@
+order_date,product,category,region,revenue,quantity,customer_id
+2025-10-01,Aurora Headphones,Audio,North America,249.00,2,C-1024
+2025-10-01,Lumen Desk Lamp,Home,Europe,89.00,3,C-1087
+2025-10-02,Stratus Backpack,Accessories,Asia,129.50,1,C-1122
+2025-10-02,Pulse Running Shoes,Apparel,North America,180.00,2,C-1055
+2025-10-03,Aurora Headphones,Audio,Europe,249.00,1,C-1210
+2025-10-04,Nimbus Mechanical Keyboard,Electronics,North America,159.00,1,C-1034
+2025-10-04,Cirrus Water Bottle,Accessories,Asia,28.00,4,C-1188
+2025-10-05,Ember Ceramic Mug,Home,Europe,22.00,6,C-1045
+2025-10-06,Pulse Running Shoes,Apparel,Asia,180.00,3,C-1301
+2025-10-07,Halo Smart Bulb,Electronics,North America,39.00,5,C-1024
+2025-10-08,Aurora Headphones,Audio,Europe,249.00,1,C-1109
+2025-10-09,Stratus Backpack,Accessories,North America,129.50,2,C-1400
+2025-10-09,Nimbus Mechanical Keyboard,Electronics,Asia,159.00,1,C-1250
+2025-10-10,Orbit Fitness Tracker,Electronics,Europe,199.00,1,C-1012
+2025-10-11,Lumen Desk Lamp,Home,North America,89.00,2,C-1087
+2025-10-12,Pulse Running Shoes,Apparel,Europe,180.00,1,C-1312
+2025-10-13,Aurora Headphones,Audio,North America,249.00,3,C-1501
+2025-10-14,Ember Ceramic Mug,Home,Asia,22.00,8,C-1188
+2025-10-15,Halo Smart Bulb,Electronics,Europe,39.00,6,C-1045
+2025-10-16,Orbit Fitness Tracker,Electronics,North America,199.00,2,C-1055
+2025-10-17,Cirrus Water Bottle,Accessories,North America,28.00,5,C-1024
+2025-10-18,Stratus Backpack,Accessories,Europe,129.50,1,C-1210
+2025-10-19,Nimbus Mechanical Keyboard,Electronics,Europe,159.00,2,C-1109
+2025-10-20,Pulse Running Shoes,Apparel,North America,180.00,1,C-1400
+2025-10-21,Lumen Desk Lamp,Home,Asia,89.00,4,C-1301
+2025-10-22,Aurora Headphones,Audio,Asia,249.00,2,C-1250
+2025-10-23,Orbit Fitness Tracker,Electronics,North America,199.00,1,C-1034
+2025-10-24,Ember Ceramic Mug,Home,Europe,22.00,10,C-1312
+2025-10-25,Halo Smart Bulb,Electronics,Asia,39.00,8,C-1122
+2025-10-26,Stratus Backpack,Accessories,North America,129.50,3,C-1501
+2025-10-27,Cirrus Water Bottle,Accessories,Europe,28.00,6,C-1012
+2025-10-28,Pulse Running Shoes,Apparel,Asia,180.00,2,C-1188
+2025-10-29,Aurora Headphones,Audio,North America,249.00,1,C-1087
+2025-11-01,Nimbus Mechanical Keyboard,Electronics,North America,159.00,1,C-1055
+2025-11-02,Lumen Desk Lamp,Home,Europe,89.00,2,C-1045
+2025-11-03,Orbit Fitness Tracker,Electronics,Europe,199.00,1,C-1210
+2025-11-04,Halo Smart Bulb,Electronics,North America,39.00,4,C-1400
+2025-11-05,Ember Ceramic Mug,Home,Asia,22.00,7,C-1301
+2025-11-06,Aurora Headphones,Audio,Asia,249.00,3,C-1250
+2025-11-07,Pulse Running Shoes,Apparel,Europe,180.00,2,C-1109
+2025-11-08,Stratus Backpack,Accessories,North America,129.50,1,C-1034
+2025-11-09,Cirrus Water Bottle,Accessories,Europe,28.00,3,C-1312
+2025-11-10,Nimbus Mechanical Keyboard,Electronics,Asia,159.00,2,C-1122
+2025-11-11,Lumen Desk Lamp,Home,North America,89.00,4,C-1501
+2025-11-12,Halo Smart Bulb,Electronics,Europe,39.00,5,C-1024
+2025-11-13,Orbit Fitness Tracker,Electronics,Asia,199.00,1,C-1188
+2025-11-14,Aurora Headphones,Audio,North America,249.00,2,C-1012
+2025-11-15,Ember Ceramic Mug,Home,Europe,22.00,9,C-1087
+2025-11-16,Pulse Running Shoes,Apparel,North America,180.00,3,C-1250
+2025-11-17,Stratus Backpack,Accessories,Asia,129.50,2,C-1400
+2025-11-18,Cirrus Water Bottle,Accessories,North America,28.00,7,C-1055
+2025-11-19,Nimbus Mechanical Keyboard,Electronics,Europe,159.00,1,C-1210
+2025-11-20,Lumen Desk Lamp,Home,Asia,89.00,3,C-1045
+2025-11-21,Halo Smart Bulb,Electronics,North America,39.00,6,C-1109
+2025-11-22,Orbit Fitness Tracker,Electronics,Europe,199.00,2,C-1034
+2025-11-23,Aurora Headphones,Audio,Asia,249.00,1,C-1501
+2025-11-24,Ember Ceramic Mug,Home,North America,22.00,5,C-1122
+2025-11-25,Pulse Running Shoes,Apparel,Europe,180.00,1,C-1301
+2025-11-26,Stratus Backpack,Accessories,North America,129.50,2,C-1188
+2025-11-27,Cirrus Water Bottle,Accessories,Asia,28.00,8,C-1312
